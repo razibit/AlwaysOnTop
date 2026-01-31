@@ -1,0 +1,62 @@
+## .NET Build outputs
+bin/
+obj/
+*.user
+*.suo
+*.cache
+*.dll
+*.exe
+*.pdb
+*.log
+
+## Visual Studio
+.vs/
+*.vsidx
+*.vspscc
+*.vsscc
+*.vssscc
+.builds
+*.pidb
+*.svclog
+*.scc
+
+## Rider
+.idea/
+*.sln.iml
+
+## Build artifacts
+publish/
+Release-v*/
+*.zip
+
+## Windows
+Thumbs.db
+Desktop.ini
+
+## Temporary files
+*.tmp
+*.temp
+*.swp
+*~
+
+## NuGet
+packages/
+*.nupkg
+*.snupkg
+
+## User-specific files
+*.userprefs
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+## Publish profiles
+PublishProfiles/
+
+## Test results
+TestResults/
+coverage/
+
+## Others
+.DS_Store
